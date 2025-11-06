@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دمو سایت عالی</title>
+  <style>
+    body{margin:0; font-family:tahoma; background:#0b0f1a; color:#e8edf3}
+    header{padding:12px; background:#12182a; color:#4cc9f0; display:flex; justify-content:space-between; align-items:center}
+    .brand{font-weight:bold}
+    .lang select{padding:6px; border-radius:6px; background:#141c32; color:#e8edf3}
+    .hero{max-width:800px; margin:40px auto; text-align:center}
+    .hero h1{font-size:28px; color:#4cc9f0}
+    .hero p{color:#a9b4c2}
+    .features{max-width:800px; margin:20px auto; display:grid; grid-template-columns:1fr 1fr; gap:16px}
+    .card{background:#12182a; padding:16px; border-radius:12px; border:1px solid #1f2a4a}
+    .card h3{margin:0 0 8px; color:#f72585}
+    footer{margin-top:40px; padding:12px; background:#0a1020; text-align:center; color:#9bd3f7}
+    @media(max-width:600px){.features{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🌌 سایت عالی</div>
+    <div class="lang">
+      <label>زبان:</label>
+      <select>
+        <option>فارسی</option>
+        <option>English</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>دموی سایت عالی</h1>
+    <p>سایتی سریع، امن و مدرن با کتابخانه رسانه فقط‌خواندنی و ظرفیت واقعی ۵۰۰ گیگابایت.</p>
+  </section>
+
+  <section class="features">
+    <div class="card"><h3>🔐 امنیت</h3><p>SHA-256، محدودیت ورود، CSP سخت‌گیرانه</p></div>
+    <div class="card"><h3>⚡ سرعت</h3><p>تک‌فایل HTML، بارگذاری سریع، Service Worker</p></div>
+    <div class="card"><h3>📂 کتابخانه</h3><p>مدیریت توسط مدیر، مشاهده عمومی فقط‌خواندنی</p></div>
+    <div class="card"><h3>🎨 طراحی</h3><p>واکنش‌گرا، هدر موبایل، کارت‌های مدرن</p></div>
+    <div class="card"><h3>🌐 چندزبانه</h3><p>انتخاب زبان فارسی/English در هدر</p></div>
+    <div class="card"><h3>💾 ظرفیت</h3><p>۵۰۰ گیگابایت واقعی با ذخیره‌سازی امن S3/MinIO</p></div>
+  </section>
+
+  <footer>© 2025 ساخته شده توسط sadeghi and sadeghian</footer>
+</body>
+</html>
